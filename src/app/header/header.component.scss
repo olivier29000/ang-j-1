@@ -1,0 +1,29 @@
+/* HEADER */
+.header {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo h1 {
+    font-size: 24px;
+}
+
+.header .nav-bar ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.header .nav-bar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.header .nav-bar a:hover {
+    text-decoration: underline;
+}

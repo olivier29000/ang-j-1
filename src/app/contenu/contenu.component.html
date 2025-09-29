@@ -1,0 +1,11 @@
+
+    <div style="display: flex;flex-wrap: wrap; margin: 50px">
+<div *ngFor = "let employe of employeList">
+<app-employe-card 
+        [nom]="employe.nom"
+        [poste]="employe.poste"
+        [departement]="employe.departement"
+        (hasBeenCanceled)="showAlert()"></app-employe-card>
+</div>
+        
+          </div>

@@ -1,0 +1,67 @@
+/* CONTENT */
+.content {
+    padding: 20px;
+}
+
+.dashboard {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard .stats {
+    display: flex;
+    gap: 30px;
+}
+
+.dashboard .stat {
+    background-color: #007BFF;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.dashboard .stat h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.dashboard .stat p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.employees-list {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.employees-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.employees-list th, .employees-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.employees-list th {
+    background-color: #f4f4f4;
+}
+
+.employees-list a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.employees-list a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,15 @@
+<!-- employee-card.component.html -->
+<div class="employee-card" >
+  <div class="card-header">
+    <img src="https://i.pinimg.com/474x/6b/75/a3/6b75a3168c0d5571df3d7f1918342825.jpg" class="employee-image" />
+    <div class="employee-info">
+      <h3 class="employee-name">{{ nom }}</h3>
+      <p class="employee-position">{{poste}}</p>
+      <p class="employee-department">{{departement}}</p>
+    </div>
+  </div>
+  <div class="card-footer">
+    <button class="view-details-button" 
+    (click)="hasBeenCanceledMethod()">Voir Détails</button>
+  </div>
+</div>
